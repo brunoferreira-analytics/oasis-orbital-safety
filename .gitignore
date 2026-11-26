@@ -1,0 +1,11 @@
+.pio/
+node_modules/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.mp4
+*.mov
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

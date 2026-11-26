@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "author": "OASIS",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": -52.9, "left": 167.8, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht1", "top": -230.1, "left": 263.4, "attrs": {} },
+    {
+      "type": "wokwi-photoresistor-sensor",
+      "id": "ldr1",
+      "top": 99.2,
+      "left": 461.6,
+      "attrs": {}
+    },
+    { "type": "wokwi-buzzer", "id": "bz1", "top": -122.4, "left": 424.2, "attrs": {} },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -3.4,
+      "left": 9.6,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -128.4,
+      "left": 80.6,
+      "attrs": { "color": "red" }
+    }
+  ],
+  "connections": [
+    [ "esp:TX0", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX0", "$serialMonitor:TX", "", [] ],
+    [ "dht1:VCC", "esp:3V3", "white", [ "v220.8", "h9.6" ] ],
+    [ "esp:D15", "dht1:SDA", "green", [ "h18.9", "v-201.8" ] ],
+    [ "esp:GND.1", "dht1:GND", "purple", [ "h18.9", "v9.5", "h19.2", "v-182.4", "h-19.2" ] ],
+    [ "ldr1:GND", "esp:GND.2", "black", [ "h38.4", "v134", "h-441.6", "h-115.2", "v-163.1" ] ],
+    [ "esp:D34", "ldr1:AO", "gray", [ "h-48", "v191.8", "h432" ] ],
+    [ "esp:D18", "bz1:1", "green", [ "h124.5", "v-86.4" ] ],
+    [ "ldr1:VCC", "esp:3V3", "red", [ "v-38.4", "h-201.6", "v67.2", "h-124.8", "h-28.5" ] ],
+    [ "esp:GND.1", "bz1:2", "black", [ "h28.5", "v-48.1", "h153.6", "v-76.8", "h0.4" ] ],
+    [ "btn1:1.l", "esp:D4", "green", [ "h-19.2", "v57.6", "h288.3" ] ],
+    [ "btn1:2.l", "esp:GND.2", "blue", [ "v19.4", "v38.4", "h172.8" ] ],
+    [ "esp:D25", "led1:A", "black", [ "h0" ] ],
+    [ "led1:C", "esp:GND.2", "cyan", [ "v201.6", "h86.8" ] ]
+  ],
+  "dependencies": {}
+}

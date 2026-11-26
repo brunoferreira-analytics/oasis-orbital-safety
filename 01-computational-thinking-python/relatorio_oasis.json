@@ -1,0 +1,19 @@
+{
+  "total_objetos_reais": 18191,
+  "por_nivel": {
+    "VERDE": 2925,
+    "AMARELO": 12933,
+    "VERMELHO": 2333
+  },
+  "qtd_alertas_vermelhos": 2333,
+  "objetos_cadastrados_manualmente": [
+    {
+      "nome": "Satelite-Teste2",
+      "tipo": "PAY",
+      "perigeu_km": 450.0,
+      "status": "+",
+      "risco": 4,
+      "nivel": "AMARELO"
+    }
+  ]
+}

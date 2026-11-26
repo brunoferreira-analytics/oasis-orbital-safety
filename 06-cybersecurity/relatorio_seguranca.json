@@ -1,0 +1,23 @@
+{
+  "data_analise": "2026-06-03 20:37:27",
+  "fonte_osint": "CelesTrak (US Space Force) - fonte publica",
+  "total_registros_coletados": 15900,
+  "hash_integridade_sha256": "9ad0b749f8177a5a8e3b675c5e515e0c1697e6e57b48f7cca7226f51bcf906b8",
+  "riscos_identificados": [
+    {
+      "risco": "Spoofing de dados orbitais (TLE falso)",
+      "descricao": "Um atacante injeta dados falsos de orbita para esconder um objeto ou criar alarme falso de colisao.",
+      "mitigacao": "Verificacao de integridade por hash e validacao cruzada com multiplas fontes."
+    },
+    {
+      "risco": "Interceptacao de telemetria (Man-in-the-Middle)",
+      "descricao": "Comunicacao entre a estacao terrena e o sistema e interceptada e possivelmente alterada.",
+      "mitigacao": "Criptografia da comunicacao (TLS) e autenticacao mutua."
+    },
+    {
+      "risco": "Fonte de dados sem autenticacao",
+      "descricao": "Dados publicos consumidos sem verificar a origem podem ser adulterados no caminho.",
+      "mitigacao": "Uso de HTTPS, verificacao de hash e assinatura digital da fonte."
+    }
+  ]
+}
